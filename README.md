@@ -70,8 +70,8 @@ I studied **BSc Information Technology** at **North-West University** and I'm lo
       <h3>🧠 <a href="https://github.com/RZandberg/ProjectFPS">ProjectFPS</a></h3>
       <p>A solo project where I build a 3D raycaster from scratch in a C# console app, with no game engine or graphics library. </p>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
-      <img src="https://img.shields.io/badge/Solo%20project-green?style=flat-square" alt="Solo project" />
-      <img src="https://img.shields.io/badge/Current%20project-yellow?style=flat-square" alt="Solo project" />
+      <img src="https://img.shields.io/badge/Solo%20project-238636?style=flat-square" alt="Solo project" />
+      <img src="https://img.shields.io/badge/In%20progress-9E6A03?style=flat-square" alt="Solo project" />
     </td>
     <td width="30%" valign="top">
       <h3>🌾 <a href="https://github.com/sulaimansulaman-dev/FarmSim">FarmSim</a></h3>
