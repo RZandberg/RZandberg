@@ -66,13 +66,19 @@ I studied **BSc Information Technology** at **North-West University** and I'm lo
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="30%" valign="top">
+      <h3>🧠 <a href="https://github.com/RZandberg/ProjectFPS">ProjectFPS</a></h3>
+      <p>A solo project where I build a 3D raycaster from scratch in a C# console app, with no game engine or graphics library. </p>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+      <img src="https://img.shields.io/badge/Solo%20project-green?style=flat-square" alt="Solo project" />
+    </td>
+    <td width="30%" valign="top">
       <h3>🌾 <a href="https://github.com/sulaimansulaman-dev/FarmSim">FarmSim</a></h3>
       <p>An educational agriculture training game built in Godot, as a group project. I mainly worked on the <b>market and currency systems</b>.</p>
       <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot" />
       <img src="https://img.shields.io/badge/Group%20project-555?style=flat-square" alt="Group project" />
     </td>
-    <td width="50%" valign="top">
+    <td width="30%" valign="top">
       <h3>📚 <a href="https://github.com/Viv120/CMPG223-Diagrams">Book Exchange System</a></h3>
       <p>A platform where NWU students donate, request and exchange second-hand books across campuses, with <b>admin tools</b> for managing records and generating reports. Built for my systems design module.</p>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
